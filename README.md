@@ -52,23 +52,28 @@
 
 ### 1. 工作台 / 数据看板
 
-![image-20260327201055265](D:\Users\y2xsec\AppData\Roaming\Typora\typora-user-images\image-20260327201055265.png)
+<img width="1910" height="925" alt="image" src="https://github.com/user-attachments/assets/0f2ed334-c8c0-4da3-ac65-ae64f55dd67d" />
+
 
 ### 2. 渗透测试项目管理
 
-![image-20260327201132958](D:\Users\y2xsec\AppData\Roaming\Typora\typora-user-images\image-20260327201132958.png)
+<img width="1910" height="925" alt="image" src="https://github.com/user-attachments/assets/bd5c7687-1969-40ca-b3df-d68512a2ae23" />
+
 
 ### 3. 漏洞详情编辑 (支持AI)
 
-![image-20260327204649235](D:\Users\y2xsec\AppData\Roaming\Typora\typora-user-images\image-20260327204649235.png)
+<img width="1910" height="925" alt="image" src="https://github.com/user-attachments/assets/a9b8daae-aabb-4ba2-8265-c04d110ad9c7" />
+
 
 ### 4. 漏洞管理
 
-![image-20260327204145787](D:\Users\y2xsec\AppData\Roaming\Typora\typora-user-images\image-20260327204145787.png)
+<img width="1910" height="925" alt="image" src="https://github.com/user-attachments/assets/f8577761-cc49-4811-a4ee-d2ef62dafb46" />
+
 
 ### 5. 用户管理
 
-![image-20260327204103695](D:\Users\y2xsec\AppData\Roaming\Typora\typora-user-images\image-20260327204103695.png)
+<img width="1910" height="925" alt="image" src="https://github.com/user-attachments/assets/540883ff-6606-49d8-a843-34bbd6f9cd4a" />
+
 
 ## 🚀 快速开始
 

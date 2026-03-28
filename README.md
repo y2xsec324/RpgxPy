@@ -155,7 +155,3 @@ npm run build
 3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 开启一个 Pull Request
-
-## 📄 开源协议
-
-本项目采用 [MIT License](LICENSE) 开源协议。

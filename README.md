@@ -49,7 +49,7 @@
 ## 📸 系统截图
 
 ### 1. 工作台 / 数据看板
-<img width="1920" height="879" alt="image" src="https://github.com/user-attachments/assets/3f964b9d-0f76-4d19-b59e-7d403e3b89b5" />
+<img width="1920" height="879" alt="image" src="https://github.com/user-attachments/assets/7463354d-1e4f-43ed-97ed-c2ad8499ebe3" />
 
 ### 2. 渗透测试项目管理
 <img width="1920" height="879" alt="image" src="https://github.com/user-attachments/assets/4e1dac50-2db7-4b90-ae85-9ee897ea3a35" />
